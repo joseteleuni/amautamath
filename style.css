@@ -967,3 +967,61 @@ textarea {
 	margin-right: auto;
 	margin-bottom: 1.5em;
 }
+
+/* --- ESTILOS PERSONALIZADOS AMAUTAMATH --- */
+
+/* Efecto Hover en las Tarjetas */
+.transition-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.transition-hover:hover {
+    transform: translateY(-5px); /* Sube la tarjeta 5 pixeles */
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175)!important; /* Sombra más fuerte */
+}
+
+/* Ajuste para que las imágenes encajen perfecto */
+.object-fit-cover {
+    object-fit: cover;
+}
+
+
+
+/* --- ESTILOS ARCHIVE / CATEGORÍAS --- */
+
+/* Efecto de elevación suave al pasar el mouse */
+.hover-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 1rem 3rem rgba(0,0,0,0.1) !important;
+}
+
+/* Títulos de archivo: Quitar el prefijo automático de WP si molesta */
+/* WP suele poner "Categoría: Álgebra". Si quieres ocultarlo visualmente usa filtros en functions.php, 
+   pero CSS aquí solo estila. */
+.archive-header h1 span {
+    /* Estilo para la parte "Categoría:" si WP la envuelve en span, depende del tema base */
+    font-weight: 300;
+    font-size: 0.6em;
+    display: block;
+    color: #6c757d;
+}
+
+/* Ajuste fino para la imagen horizontal */
+.object-fit-cover {
+    object-fit: cover; /* Recorta la imagen para llenar el espacio sin estirarse */
+}
+
+/* Limpiar estilos de paginación por defecto de WP para que usen botones Bootstrap */
+.pagination .page-numbers {
+    /* A veces WP genera clases sin bootstrap, esto asegura que no se rompa */
+    margin: 0 5px;
+    text-decoration: none;
+}
+.pagination .current {
+    font-weight: bold;
+    text-decoration: underline;
+}
